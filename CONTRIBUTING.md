@@ -39,7 +39,7 @@ Instead, report security issues privately via GitHub Security Advisories (`https
 
 ## Making Changes
 
-- Create a focused branch from `main` (e.g., `fix/clipboard-timeout` or `feat/tip-jar`).
+- Create a focused branch from `develop` (e.g., `fix/clipboard-timeout` or `feat/tip-jar`) and open your Pull Request targeting **`develop`**.
 - Follow the existing Flutter/Riverpod architecture and `analysis_options.yaml` lint rules.
 - Keep cryptographic, sync, and database changes well-tested. Never commit `.env` files, API secrets, or keystores.
 - Run `flutter analyze` and `flutter test` before opening a Pull Request.
@@ -48,8 +48,8 @@ Instead, report security issues privately via GitHub Security Advisories (`https
 
 ## Pull Request Process
 
-1. Ensure your branch is up to date with `main` and all tests/lints pass.
-2. Open a Pull Request with a clear summary of **what** changed, **why**, and **how** it was tested (including platforms tested: iOS, Android, macOS, Windows, or Web).
+1. Ensure your branch is up to date with `develop` and all tests/lints pass.
+2. Open a Pull Request targeting **`develop`** with a clear summary of **what** changed, **why**, and **how** it was tested (including platforms tested: iOS, Android, macOS, Windows, or Web).
 3. Address any review feedback cleanly.
 
 ---
